@@ -1,10 +1,10 @@
 {
-  "versionCode": 179973013,
-  "versionName": "4.9.1-beta.5",
-  "apkUrl": "https:\/\/github.com\/xr3ed\/CloudStreamXR-Beta\/releases\/download\/v4.9.1-beta.5\/CloudStreamXR-Beta-v4.9.1-beta.5.apk",
-  "changelog": "Pembaruan Beta 5 (v4.9.1-beta.5):\n~ Fix proses instal otomatis tidak muncul setelah selesai unduh update\n~ Fix BoneTV loading lama, error, & force close di TV\/STB 32-bit\n~ Pil plugin kini tetap bisa digunakan untuk ganti plugin saat sedang memuat (TV & HP)\n~ Fix navigasi\/fokus TV hilang saat kembali dari Daftar Saya di kategori bawah\n~ Tampilan loading Live Event TV lebih ringan & penyesuaian tampilan versi di Info Aplikasi Android",
+  "versionCode": 179973197,
+  "versionName": "4.9.1-beta.6",
+  "apkUrl": "https:\/\/github.com\/xr3ed\/CloudStreamXR-Beta\/releases\/download\/v4.9.1-beta.6\/CloudStreamXR-Beta-v4.9.1-beta.6.apk",
+  "changelog": "Pembaruan Beta 6 (v4.9.1-beta.6):\n~ Fix gambar saat masuk layar penuh Live Event di Android TV \/ STB\n~ Fix crash saat memutar siaran Widevine DRM di mini-player HP\n~ Fix navigasi D-pad grid Live Event TV\n~ Tampilan loading TV baru yang lebih rapi & tetap ringan untuk Movie dan Live Event\n~ Perbaikan menu Laporan di HP: gulir otomatis, ketik langsung tanpa pop-up, & fix timeout pengiriman",
   "forceUpdate": false,
-  "buildTime": 1798383966003,
-  "fileSize": 73917200,
-  "sha256": "0b1675aa317b3d5e25ef2930240e0afa05423cb457035e43a9e00e7b4ebabe79"
+  "buildTime": 1798393415680,
+  "fileSize": 73929489,
+  "sha256": "aeb573a63323ac6b7ca6ac9767927c8fd1bf407cffe38b28230d340d951dc194"
 }
