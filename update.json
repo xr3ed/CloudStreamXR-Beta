@@ -1,10 +1,10 @@
 {
-  "versionCode": 179972559,
-  "versionName": "4.9.1-beta.4",
-  "apkUrl": "https:\/\/github.com\/xr3ed\/CloudStreamXR-Beta\/releases\/download\/v4.9.1-beta.4\/CloudStreamXR-Beta-v4.9.1-beta.4.apk",
-  "changelog": "~ Fix force close & stuck profil (BoneTV\/STB) + pemulihan crash-loop\n~ Fix plugin hilang, crash Android 8 & 12–16, serta hemat RAM\n~ Hero banner lebih mulus, fix login Simkl\/AniList\/MAL & dialog update baru\n~ Fix subtitle sync, DRM non-DASH, navigasi D-pad TV & ikon unduhan\n~ Termasuk fitur Beta 1: Live Event mini-player, CloudXR sync & subfolder",
+  "versionCode": 179973013,
+  "versionName": "4.9.1-beta.5",
+  "apkUrl": "https:\/\/github.com\/xr3ed\/CloudStreamXR-Beta\/releases\/download\/v4.9.1-beta.5\/CloudStreamXR-Beta-v4.9.1-beta.5.apk",
+  "changelog": "Pembaruan Beta 5 (v4.9.1-beta.5):\n~ Fix proses instal otomatis tidak muncul setelah selesai unduh update\n~ Fix BoneTV loading lama, error, & force close di TV\/STB 32-bit\n~ Pil plugin kini tetap bisa digunakan untuk ganti plugin saat sedang memuat (TV & HP)\n~ Fix navigasi\/fokus TV hilang saat kembali dari Daftar Saya di kategori bawah\n~ Tampilan loading Live Event TV lebih ringan & penyesuaian tampilan versi di Info Aplikasi Android",
   "forceUpdate": false,
-  "buildTime": 1798358513313,
-  "fileSize": 73909013,
-  "sha256": "3e46feee804226de85b37acfda1305ebe0c9ea587d6da725d5725636aafdb13d"
+  "buildTime": 1798383966003,
+  "fileSize": 73917200,
+  "sha256": "0b1675aa317b3d5e25ef2930240e0afa05423cb457035e43a9e00e7b4ebabe79"
 }
