@@ -1,10 +1,10 @@
 {
-  "versionCode": 179971607,
-  "versionName": "4.9.1-beta.1",
-  "apkUrl": "https:\/\/github.com\/xr3ed\/CloudStreamXR-Beta\/releases\/download\/v4.9.1-beta.1\/CloudStreamXR-Beta-v4.9.1-beta.1.apk",
-  "changelog": "~ Live Event baru dengan mini-player langsung & fullscreen instan\n~ Sinkronisasi riwayat, Daftar Saya & backup lintas perangkat via CloudXR\n~ Daftar kustom & subfolder di Daftar Saya\n~ Pembaruan tampilan profil, beranda TV & dialog update\n~ Peningkatan unduhan, pemutar, subtitle 4K & perbaikan bug navigasi TV",
+  "versionCode": 179972559,
+  "versionName": "4.9.1-beta.2",
+  "apkUrl": "https:\/\/github.com\/xr3ed\/CloudStreamXR-Beta\/releases\/download\/v4.9.1-beta.2\/CloudStreamXR-Beta-v4.9.1-beta.2.apk",
+  "changelog": "Pembaruan Beta 2 (v4.9.1-beta.2):\n~ Fix force close & stuck menu profil pada plugin Live Event (BoneTV) di STB\/Android TV + pemulihan crash-loop otomatis\n~ Fix plugin hilang\/berkurang saat sinkronisasi & validasi file ekstensi agar tidak korup\n~ Fix crash di Android 8 ke bawah, crash Lanjutkan Menonton, & ForegroundService di Android 12–16\n~ Preload hero banner & transisi loading lebih mulus (bebas geser) saat ganti plugin di HP + perbaikan dialog pilih penyedia\n~ Fix login akun sinkronisasi (Simkl\/AniList\/MAL) pada versi Beta & perbaikan notifikasi update berulang\n~ Fix sinkronisasi subtitle, DRM non-DASH, navigasi D-pad daftar episode TV, ikon unduhan selesai, & penghematan RAM\n\nTermasuk dari Beta 1 (v4.9.1-beta.1):\n~ Live Event baru dengan mini-player langsung & fullscreen instan\n~ Sinkronisasi riwayat, Daftar Saya & backup lintas perangkat via CloudXR\n~ Daftar kustom & subfolder di Daftar Saya\n~ Pembaruan tampilan profil, beranda TV & dialog update\n~ Peningkatan unduhan, pemutar, subtitle 4K & perbaikan bug navigasi TV",
   "forceUpdate": false,
-  "buildTime": 1798296991144,
-  "fileSize": 73896724,
-  "sha256": "c98a0ce13a536972171b237c671cd56a63e5876c0f0cddaafb5a50f44101698d"
+  "buildTime": 1798356663793,
+  "fileSize": 73909013,
+  "sha256": "edc3b0d0ea37afd5117b193970106cbb5366b99934c1c104df88b7aa8ffda06a"
 }
