@@ -1,10 +1,10 @@
 {
-  "versionCode": 179972559,
-  "versionName": "4.9.1-beta.3",
-  "apkUrl": "https:\/\/github.com\/xr3ed\/CloudStreamXR-Beta\/releases\/download\/v4.9.1-beta.3\/CloudStreamXR-Beta-v4.9.1-beta.3.apk",
-  "changelog": "Pembaruan Beta 3 (v4.9.1-beta.3):\n~ Fix force close & stuck menu profil pada plugin Live Event (BoneTV) di STB\/Android TV + pemulihan crash-loop otomatis\n~ Fix plugin hilang\/berkurang saat sinkronisasi & validasi file ekstensi agar tidak korup\n~ Fix crash di Android 8 ke bawah, crash Lanjutkan Menonton, & ForegroundService di Android 12–16\n~ Preload hero banner & transisi loading lebih mulus (bebas geser) saat ganti plugin di HP + perbaikan dialog pilih penyedia\n~ Fix login akun sinkronisasi (Simkl\/AniList\/MAL) pada versi Beta & perbaikan notifikasi update berulang\n~ Fix sinkronisasi subtitle, DRM non-DASH, navigasi D-pad daftar episode TV, ikon unduhan selesai, & penghematan RAM\n\nTermasuk dari Beta 1 (v4.9.1-beta.1):\n~ Live Event baru dengan mini-player langsung & fullscreen instan\n~ Sinkronisasi riwayat, Daftar Saya & backup lintas perangkat via CloudXR\n~ Daftar kustom & subfolder di Daftar Saya\n~ Pembaruan tampilan profil, beranda TV & dialog update\n~ Peningkatan unduhan, pemutar, subtitle 4K & perbaikan bug navigasi TV",
-  "forceUpdate": false,
-  "buildTime": 1798357979166,
-  "fileSize": 73909013,
-  "sha256": "becad341565b5946045ab3cc4161ab51106c79b64e5dfb4ae5a416a11c23f143"
+    "versionCode":  179972559,
+    "versionName":  "4.9.1-beta.3",
+    "apkUrl":  "https://github.com/xr3ed/CloudStreamXR-Beta/releases/download/v4.9.1-beta.3/CloudStreamXR-Beta-v4.9.1-beta.3.apk",
+    "changelog":  "~ Fix force close & stuck profil (BoneTV/STB) + pemulihan crash-loop\n~ Fix plugin hilang, crash Android 8 & 12–16, serta hemat RAM\n~ Hero banner lebih mulus, fix login Simkl/AniList/MAL & dialog update baru\n~ Fix subtitle sync, DRM non-DASH, navigasi D-pad TV & ikon unduhan\n~ Termasuk fitur Beta 1: Live Event mini-player, CloudXR sync & subfolder",
+    "forceUpdate":  false,
+    "buildTime":  1798357979166,
+    "fileSize":  73909013,
+    "sha256":  "becad341565b5946045ab3cc4161ab51106c79b64e5dfb4ae5a416a11c23f143"
 }
