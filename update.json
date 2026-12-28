@@ -1,10 +1,10 @@
 {
-  "versionCode": 179973197,
-  "versionName": "4.9.1-beta.6",
-  "apkUrl": "https:\/\/github.com\/xr3ed\/CloudStreamXR-Beta\/releases\/download\/v4.9.1-beta.6\/CloudStreamXR-Beta-v4.9.1-beta.6.apk",
-  "changelog": "Pembaruan Beta 6 (v4.9.1-beta.6):\n~ Fix gambar saat masuk layar penuh Live Event di Android TV \/ STB\n~ Fix crash saat memutar siaran Widevine DRM di mini-player HP\n~ Fix navigasi D-pad grid Live Event TV\n~ Tampilan loading TV baru yang lebih rapi & tetap ringan untuk Movie dan Live Event\n~ Perbaikan menu Laporan di HP: gulir otomatis, ketik langsung tanpa pop-up, & fix timeout pengiriman",
+  "versionCode": 179973911,
+  "versionName": "4.9.1-beta.7",
+  "apkUrl": "https:\/\/github.com\/xr3ed\/CloudStreamXR-Beta\/releases\/download\/v4.9.1-beta.7\/CloudStreamXR-Beta-v4.9.1-beta.7.apk",
+  "changelog": "Pembaruan Beta 7 (v4.9.1-beta.7):\n~ Sinkronisasi otomatis ekstensi\/plugin yang hilang saat splash screen (termasuk setelah hapus data \/ instal ulang)\n~ Pengaturan pribadi (tema, warna, layout, bahasa, pemutar, & subtitle) kini tidak lagi tertimpa saat update aplikasi\n~ Fix Animasi buka panel Traktir Kopi & Laporan di HP",
   "forceUpdate": false,
-  "buildTime": 1798393415680,
-  "fileSize": 73929489,
-  "sha256": "aeb573a63323ac6b7ca6ac9767927c8fd1bf407cffe38b28230d340d951dc194"
+  "buildTime": 1798437426701,
+  "fileSize": 73945874,
+  "sha256": "bde7febcb3ebece85e2a804bda8677b3295e66025225a0d5fc08d02a2fb18210"
 }
