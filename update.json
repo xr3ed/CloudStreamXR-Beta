@@ -2,7 +2,7 @@
   "versionCode": 179975683,
   "versionName": "4.9.1-beta.8",
   "apkUrl": "https:\/\/github.com\/xr3ed\/CloudStreamXR-Beta\/releases\/download\/v4.9.1-beta.8\/CloudStreamXR-Beta-v4.9.1-beta.8.apk",
-  "changelog": "Pembaruan Beta 9 (v4.9.1-beta.9):\n~ Perombakan UX Live Event: hilangkan navigasi bawah di HP Portrait, tambah Pencarian Channel Live, serta pintasan Pengaturan di menu profil Live & Mode Lite\n~ Loading layar Android TV baru (Skeleton Pulse Alpha 1:1 untuk Movie & Live Full Canvas + spinner mini di dalam Pil Plugin)\n~ Fix tombol Back bertahap di Live Event TV & tukar navigasi D-Pad Fullscreen (â—€\/â–¶ ganti saluran, â–²\/â–¼ buka daftar saluran)\n~ Tambah tombol Pengaturan cepat untuk plugin StreamPlay & TorraStream di beranda + perbaiki fokus D-Pad TV\n~ Fix crash plugin berbasis Compose (Cinemacity), error izin (EACCES) aset plugin bawaan, Splash Hub bootstrap, & pemisahan identitas perangkat",
+  "changelog": "Pembaruan Beta 9 (v4.9.1-beta.9):\n~ Perombakan UX Live Event: hilangkan navigasi bawah di HP Portrait, tambah Pencarian Channel Live, serta pintasan Pengaturan di menu profil Live & Mode Lite\n~ Loading layar Android TV baru (Skeleton Pulse Alpha 1:1 untuk Movie & Live Full Canvas + spinner mini di dalam Pil Plugin)\n~ Fix tombol Back bertahap di Live Event TV & tukar navigasi D-Pad Fullscreen (◀\/▶ ganti saluran, ▲\/▼ buka daftar saluran)\n~ Tambah tombol Pengaturan cepat untuk plugin StreamPlay & TorraStream di beranda + perbaiki fokus D-Pad TV\n~ Fix crash plugin berbasis Compose (Cinemacity), error izin (EACCES) aset plugin bawaan, Splash Hub bootstrap, & pemisahan identitas perangkat",
   "forceUpdate": true,
   "buildTime": 1798543192288,
   "fileSize": 77985945,
